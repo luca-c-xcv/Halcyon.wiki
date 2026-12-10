@@ -101,4 +101,4 @@ mv -- "$cfg/quickshell.bak.TIMESTAMP" "$cfg/quickshell"
 Use the same principle for individual Hyprland and portal files. Restoring a configuration
 does not undo installed packages, service changes, group membership or the folder default.
 
-[Home](Home.md) · [Troubleshooting](Troubleshooting.md)
+[Home](https://github.com/luca-c-xcv/Halcyon/wiki/Home) · [Troubleshooting](https://github.com/luca-c-xcv/Halcyon/wiki/Troubleshooting)
